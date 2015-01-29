@@ -7,7 +7,7 @@ Thursday: obtaining KNMI data, d3 mapping
 
 Friday: KNMI data, d3 mapping
 
-
+--------------------------------------------------------------------------------------------------------------
 Monday: d3.geo map different map, placing stations
 
 Wednesday: interactivity hover over stations, peer review
@@ -18,7 +18,7 @@ Friday: adding different year precipitation and dropdown selection options
 
 Weekend: Graphs
 
-
+--------------------------------------------------------------------------------------------------------------
 Monday: Interactivity graphs, dropdown buttons to select year and weather stations
 
 Tuesday: Adding temperature data, dropdown button for graphs, Voronoi tesselation
